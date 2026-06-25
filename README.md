@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Vaishnavi
-**A passionate Software Developer 💻 ||Backend Developer in progress from India**
+**A passionate Software Developer 💻**
 
-Email Me 👉 ✉️ **vaishnavidhawale198@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **vaishnavidhawale198@gmail.com**  😊😊
 
 - 🔭 **I’m currently working on:** Smart CRM System (FastAPI + SQLAlchemy)
 - 🌱 **I’m currently learning:** Backend Development, APIs, JWT Authentication, Cloud Basics

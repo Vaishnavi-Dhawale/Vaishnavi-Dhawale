@@ -9,7 +9,6 @@ Email Me 👉 ✉️ **vaishnavidhawale198@gmail.com**  😊😊
 - 🤔 **I’m looking for help with:** Advanced Backend Concepts & System Design
 - 💬 **Ask me about:** Python, FastAPI, Projects, Placement Preparation
 - 📫 **How to reach me:** vaishnavidhawale198@gmail.com
-- 😄 **Pronouns:** Vaishnavi
 - ⚡ **Fun fact:** I turn ideas into real-world projects 🚀
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vaishnavi-dhawale-262703329) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vaishnavidhawale1908@gmail.com) 
